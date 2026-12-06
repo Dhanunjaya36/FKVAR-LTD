@@ -1,11 +1,4 @@
 {
-  "name": "fkvar-ltd",
-  "compatibility_date": "2026-12-06",
-  "assets": {
-    "directory": "./"
-  }
-}
-{
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fkvar-ltd",
   "compatibility_date": "2026-12-06",
