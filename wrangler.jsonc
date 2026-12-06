@@ -5,3 +5,22 @@
     "directory": "./"
   }
 }
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fkvar-ltd",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    {
+      "pattern": "fkvar-ltd.co.uk/*",
+      "zone_name": "fkvar-ltd.co.uk"
+    },
+    {
+      "pattern": "www.fkvar-ltd.co.uk/*",
+      "zone_name": "fkvar-ltd.co.uk"
+    }
+  ]
+}
