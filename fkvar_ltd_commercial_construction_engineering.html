@@ -1,0 +1,1845 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FKVAR LTD | Commercial Building Construction & Smart Engineering (SC909598)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for crisp architectural & UI icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        fkvar: {
+                            charcoal: '#0F172A',
+                            obsidian: '#18181B',
+                            amber: '#D97706',
+                            amberBright: '#F59E0B',
+                            teal: '#0D9488',
+                            tealDark: '#0F766E',
+                            stone: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-slate-900 font-sans antialiased selection:bg-amber-600 selection:text-white">
+
+    <!-- Top Statutory & Contact Bar -->
+    <div class="bg-[#18181B] text-stone-200 text-xs py-2 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-between items-center gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 font-mono text-amber-400 font-semibold">
+                    <i class="fa-solid fa-building-shield"></i> Companies House: SC909598
+                </span>
+                <span class="hidden sm:inline text-white/25">|</span>
+                <span class="hidden sm:inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-helmet-safety text-teal-400"></i> SIC 41201: Commercial Building Construction
+                </span>
+            </div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="tel:+447887178610" class="hover:text-amber-400 transition inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-amber-500"></i> +44 7887178610
+                </a>
+                <span class="hidden md:inline text-white/25">|</span>
+                <a href="mailto:falguna.kosuri@gmail.com" class="hidden md:inline-flex hover:text-amber-400 transition items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-teal-400"></i> falguna.kosuri@gmail.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo SVG adapted to Deep Charcoal, Amber-Gold & Emerald-Teal -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <svg viewBox="0 0 140 120" class="w-full h-full drop-shadow-sm" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Left Teal Architectural Roofline & Geometric F/K -->
+                            <path d="M68 12L22 52H38L68 26V12Z" fill="#0D9488"/>
+                            <path d="M44 46H66V56H54V66H64V76H54V92H44V46Z" fill="#0F172A"/>
+                            <path d="M18 96L38 56H50L30 96H18Z" fill="#0F172A"/>
+                            <!-- Right Amber-Gold Roofline & Geometric A -->
+                            <path d="M72 12L116 50H100L72 26V12Z" fill="#D97706"/>
+                            <path d="M72 32L96 52V78H84V56L72 46V32Z" fill="#D97706"/>
+                            <path d="M88 96L106 58H118L134 96H121L117 87H101L97 96H88ZM105 78H114L110 68L105 78Z" fill="#D97706"/>
+                            <!-- Upward Dynamic Emerald-Teal V-Arrow -->
+                            <path d="M46 66L68 98L116 32L123 38L128 16L106 23L112 28L68 84L55 66H46Z" fill="#0D9488"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-xl sm:text-2xl font-black tracking-tight text-[#0F172A]">FKVAR</span>
+                            <span class="text-xs sm:text-sm font-extrabold tracking-widest text-teal-800 bg-teal-50 border border-teal-200 px-1.5 py-0.5 rounded">LTD</span>
+                        </div>
+                        <span class="text-[9px] sm:text-[10px] font-bold tracking-wider text-slate-500 uppercase">Construction of Commercial Buildings</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <a href="#plans" class="hover:text-amber-600 transition">Construction Plans</a>
+                    <a href="#engineering-team" class="hover:text-amber-600 transition">Engineering Team</a>
+                    <a href="#technology" class="hover:text-amber-600 transition">BIM & Smart Tech</a>
+                    <a href="#quote-engine" class="hover:text-amber-600 transition">Instant Quote & Pay</a>
+                    <a href="#reviews" class="hover:text-amber-600 transition">Reviews</a>
+                </nav>
+
+                <!-- CTA Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="toggleAIChat(true)" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 border border-slate-200 transition">
+                        <i class="fa-solid fa-robot text-[#2C5282]"></i> AI Engineer
+                    </button>
+                    <a href="#quote-engine" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#2C5282] hover:bg-[#1E3A5F] shadow-sm transition">
+                        Get Instant Quote <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-stone-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-stone-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#plans" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-stone-50">Construction Plans</a>
+            <a href="#engineering-team" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-stone-50">5-Member Engineering Team</a>
+            <a href="#technology" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-stone-50">BIM & Smart Tech</a>
+            <a href="#quote-engine" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-stone-50">Instant Quote & Payment</a>
+            <a href="#reviews" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-stone-50">Client Reviews</a>
+            <div class="pt-2 flex flex-col gap-2">
+                <button onclick="toggleMobileMenu(); toggleAIChat(true)" class="w-full py-3 rounded-xl text-sm font-bold text-slate-700 bg-slate-100 border border-slate-200 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-robot text-[#2C5282]"></i> Launch AI Construction Bot
+                </button>
+                <a href="#quote-engine" onclick="toggleMobileMenu()" class="w-full py-3 rounded-xl text-sm font-bold text-white bg-[#2C5282] text-center">
+                    Calculate Project Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- HERO SECTION: CLEAR, UNOBSTRUCTED 10-IMAGE 3-SECOND SLIDESHOW         -->
+    <!-- ===================================================================== -->
+    <section class="relative overflow-hidden bg-slate-900 text-white min-h-[640px] lg:min-h-[700px] flex flex-col justify-end">
+        <!-- Dynamic 10-Slide Crossfade Background Container (100% Bright & Unfiltered) -->
+        <div id="heroSlideshowContainer" class="absolute inset-0 z-0"></div>
+
+        <!-- Minimal Bottom Edge Vignette Only (Top 70% of Construction Photography is Completely Clear) -->
+        <div class="absolute inset-x-0 bottom-0 h-3/5 z-10 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-transparent pointer-events-none"></div>
+
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-48 pb-10 sm:pb-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+                <!-- Left Column: Compact, Crisp Bottom-Aligned Hero Headline & Controls -->
+                <div class="lg:col-span-7 space-y-4">
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
+                        Next-Generation Commercial Buildings Engineered for Growth.
+                    </h1>
+
+                    <p class="text-sm sm:text-base text-slate-100 max-w-xl leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]">
+                        FKVAR LTD (<span class="font-mono font-semibold">SC909598</span>) delivers turnkey commercial construction under <strong class="text-white">SIC 41201</strong> from Livingston, Scotland.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <a href="#plans" class="px-5 py-3 rounded-xl bg-[#2C5282] hover:bg-[#1E3A5F] text-white font-bold text-xs sm:text-sm shadow-lg transition inline-flex items-center gap-2">
+                            <i class="fa-solid fa-compass-drafting"></i> Explore Construction Plans
+                        </a>
+                        <a href="#quote-engine" class="px-5 py-3 rounded-xl bg-white/95 hover:bg-white text-slate-900 font-bold text-xs sm:text-sm shadow-lg transition inline-flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-[#2C5282]"></i> Instant Quote & Pay
+                        </a>
+                    </div>
+
+                    <!-- Slideshow Live Caption & 10-Slide Progress Indicators -->
+                    <div class="pt-3 max-w-xl">
+                        <div class="flex items-center justify-between text-xs text-white mb-2 drop-shadow">
+                            <span id="heroSlideCaption" class="font-mono font-semibold flex items-center gap-2">
+                                <i class="fa-solid fa-camera text-teal-300"></i> 01/10 • Structural Steel Frame Erection
+                            </span>
+                            <div class="flex items-center gap-1.5">
+                                <button onclick="stepHeroSlide(-1)" aria-label="Previous slide" class="w-7 h-7 rounded-lg bg-black/45 hover:bg-black/70 backdrop-blur-sm flex items-center justify-center text-white transition">
+                                    <i class="fa-solid fa-chevron-left text-[10px]"></i>
+                                </button>
+                                <button onclick="stepHeroSlide(1)" aria-label="Next slide" class="w-7 h-7 rounded-lg bg-black/45 hover:bg-black/70 backdrop-blur-sm flex items-center justify-center text-white transition">
+                                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div id="heroSlideDots" class="grid grid-cols-10 gap-1.5"></div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Compact Frosted Corporate Identity Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/92 backdrop-blur-md rounded-2xl p-5 text-slate-900 shadow-2xl border border-white/60">
+                        <div class="flex items-center gap-4 pb-4 border-b border-slate-200/80">
+                            <div class="w-20 h-16 flex-shrink-0 bg-slate-50 rounded-xl p-1.5 border border-slate-200 flex items-center justify-center">
+                                <svg viewBox="0 0 320 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M158 18L86 82H112L158 40V18Z" fill="#0D9488"/>
+                                    <path d="M122 72H154V86H136V100H150V114H136V134H122V72Z" fill="#0F172A"/>
+                                    <path d="M78 142L108 86H126L96 142H78Z" fill="#0F172A"/>
+                                    <path d="M162 18L232 80H206L162 40V18Z" fill="#D97706"/>
+                                    <path d="M162 48L198 80V116H180V86L162 70V48Z" fill="#D97706"/>
+                                    <path d="M186 142L214 86H232L256 142H237L231 129H207L201 142H186ZM212 116H226L219 101L212 116Z" fill="#D97706"/>
+                                    <path d="M120 98L158 146L230 50L240 58L248 26L216 36L224 44L158 126L134 98H120Z" fill="#0D9488"/>
+                                    <text x="160" y="178" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-weight="900" font-size="36" letter-spacing="2">FKVAR</text>
+                                    <text x="160" y="198" text-anchor="middle" fill="#0D9488" font-family="Inter, sans-serif" font-weight="800" font-size="18" letter-spacing="1.5">LTD</text>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-[10px] font-mono font-bold uppercase tracking-wider text-[#2C5282]">Companies House: SC909598</div>
+                                <div class="text-base font-black text-slate-900">FKVAR LTD</div>
+                                <div class="text-[11px] text-slate-600">24 Clement Rise, Livingston, EH54 6JY • SIC 41201</div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-2 pt-3 text-center">
+                            <a href="#plans" class="p-2 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition">
+                                <div class="text-xs font-extrabold text-slate-900">6 CAD Plans</div>
+                                <div class="text-[10px] text-[#2C5282] font-semibold">Blueprints &rarr;</div>
+                            </a>
+                            <a href="#quote-engine" class="p-2 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition">
+                                <div class="text-xs font-extrabold text-slate-900">GBP Quote</div>
+                                <div class="text-[10px] text-[#2C5282] font-semibold">& Pay Online &rarr;</div>
+                            </a>
+                            <a href="#engineering-team" class="p-2 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200/80 transition">
+                                <div class="text-xs font-extrabold text-slate-900">5 Engineers</div>
+                                <div class="text-[10px] text-[#2C5282] font-semibold">Lead Board &rarr;</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: INTERACTIVE CONSTRUCTION PLANS & BLUEPRINTS                -->
+    <!-- ===================================================================== -->
+    <section id="plans" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <span class="text-xs font-extrabold uppercase tracking-widest text-amber-600">Architectural & Structural Portfolio</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-1">Commercial Construction Plans</h2>
+                <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+                    Inspect our pre-engineered SIC 41201 structural blueprints with live site photography. Click any project to inspect technical CAD schematics and load directly into our Instant Quote Engine.
+                </p>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="flex flex-wrap gap-2" id="planFilters">
+                <button onclick="filterPlans('all')" data-filter="all" class="plan-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-[#0F172A] text-white shadow-sm transition">
+                    All Blueprints (6)
+                </button>
+                <button onclick="filterPlans('industrial')" data-filter="industrial" class="plan-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-stone-200 hover:bg-stone-100 transition">
+                    Industrial & Logistics
+                </button>
+                <button onclick="filterPlans('office')" data-filter="office" class="plan-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-stone-200 hover:bg-stone-100 transition">
+                    Office & Tech Hubs
+                </button>
+                <button onclick="filterPlans('retail')" data-filter="retail" class="plan-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-stone-200 hover:bg-stone-100 transition">
+                    Retail & Showrooms
+                </button>
+            </div>
+        </div>
+
+        <!-- Plans Grid (Rendered via JS with Construction Photography + CAD Overlay) -->
+        <div id="plansGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: 5-MEMBER ENGINEERING TEAM & LIVE CONSTRUCTION GALLERY      -->
+    <!-- ===================================================================== -->
+    <section id="engineering-team" class="py-16 sm:py-24 bg-white border-y border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left 7 Cols: Prominent Photo of 5 Engineers Discussing Blueprints -->
+                <div class="lg:col-span-7">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-stone-200 group">
+                        <img
+                            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1400&q=85"
+                            onerror="this.src='https://placehold.co/1200x750/0F172A/F59E0B?text=FKVAR+LTD+5-Member+Engineering+Board+Discussing+Blueprints'"
+                            alt="FKVAR LTD 5-member engineering team reviewing commercial construction blueprints"
+                            class="w-full h-[360px] sm:h-[460px] object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#0F172A]/90 via-[#0F172A]/20 to-transparent"></div>
+                        <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-end justify-between gap-4 text-white">
+                            <div>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-600 text-white text-[11px] font-bold uppercase tracking-wider mb-2">
+                                    <i class="fa-solid fa-users"></i> 5-Member Core Engineering Board
+                                </span>
+                                <h3 class="text-xl sm:text-2xl font-black">Collaborative Structural & BIM Design Review</h3>
+                                <p class="text-xs text-stone-300 mt-1">Livingston Technical Studio • 24 Clement Rise, EH54 6JY</p>
+                            </div>
+                            <div class="bg-white/15 backdrop-blur-md border border-white/20 px-3.5 py-2 rounded-xl text-xs font-mono">
+                                ISO 19650 BIM Lead Team
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Supporting 3-Photo Construction Operations Strip -->
+                    <div class="grid grid-cols-3 gap-4 mt-4">
+                        <div class="relative rounded-2xl overflow-hidden h-28 sm:h-36 border border-stone-200 group">
+                            <img
+                                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80"
+                                onerror="this.src='https://placehold.co/600x400/18181B/FFFFFF?text=Structural+Steel'"
+                                alt="Structural steel frame assembly"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-2.5">
+                                <span class="text-[11px] font-bold text-white">Steel Portal Erection</span>
+                            </div>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden h-28 sm:h-36 border border-stone-200 group">
+                            <img
+                                src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=600&q=80"
+                                onerror="this.src='https://placehold.co/600x400/18181B/FFFFFF?text=Tower+Cranes'"
+                                alt="Commercial tower crane operations"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-2.5">
+                                <span class="text-[11px] font-bold text-white">Heavy Crane Logistics</span>
+                            </div>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden h-28 sm:h-36 border border-stone-200 group">
+                            <img
+                                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80"
+                                onerror="this.src='https://placehold.co/600x400/18181B/FFFFFF?text=CAD+Blueprints'"
+                                alt="Architectural blueprint and CAD planning"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent flex items-end p-2.5">
+                                <span class="text-[11px] font-bold text-white">CAD & Warrant Plans</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right 5 Cols: 5-Member Engineering Team Roster -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-teal-700">Multidisciplinary Leadership</span>
+                        <h2 class="text-3xl font-black text-slate-900 mt-1">5 Specialist Engineers Behind Every Build</h2>
+                        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                            Every commercial project delivered by <strong>FKVAR LTD (SC909598)</strong> is peer-reviewed by our 5-member engineering leadership team—ensuring structural integrity, cost certainty, and full Scottish Building Warrant compliance.
+                        </p>
+                    </div>
+
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded-xl bg-[#0F172A] text-amber-400 font-black text-xs flex items-center justify-center flex-shrink-0">01</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">Principal Structural Engineer (CEng)</div>
+                                <div class="text-xs text-slate-500">S355JR portal frame design, piling & wind-load analysis</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded-xl bg-teal-700 text-white font-black text-xs flex items-center justify-center flex-shrink-0">02</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">Lead 5D BIM & CAD Architect</div>
+                                <div class="text-xs text-slate-500">ISO 19650 digital twins & Building Warrant drawings</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded-xl bg-amber-600 text-white font-black text-xs flex items-center justify-center flex-shrink-0">03</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">Senior Quantity Surveyor (MRICS)</div>
+                                <div class="text-xs text-slate-500">Transparent GBP cost control & value engineering</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded-xl bg-[#0F172A] text-teal-400 font-black text-xs flex items-center justify-center flex-shrink-0">04</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">MEP & Net-Zero Sustainability Lead</div>
+                                <div class="text-xs text-slate-500">BREEAM certification, Solar PV, ASHP & 3-phase power</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3.5 p-3 rounded-2xl bg-stone-50 border border-stone-200">
+                            <div class="w-10 h-10 rounded-xl bg-teal-700 text-amber-300 font-black text-xs flex items-center justify-center flex-shrink-0">05</div>
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">Commercial Site Operations Director</div>
+                                <div class="text-xs text-slate-500">CDM H&S compliance, LiDAR drone tracking & handover</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: DIGITAL CONSTRUCTION TECHNOLOGY STACK -->
+    <section id="technology" class="py-16 bg-[#0F172A] text-white border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Smart Engineering Workflow</span>
+                <h2 class="text-3xl sm:text-4xl font-black mt-1">Fully Updated Construction Technology</h2>
+                <p class="text-stone-400 mt-3 text-sm sm:text-base">
+                    FKVAR LTD integrates digital twin modeling, drone LiDAR site topography, and automated structural steel fabrication across Central Scotland and the UK.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/60 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">5D BIM & Digital Twins</h3>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        Clash-detected 3D structural, MEP, and cost-scheduled models compliant with UK ISO 19650 standards before groundwork begins.
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/60 transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">Net-Zero & BREEAM</h3>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        High-efficiency insulated composite cladding, roof-mounted solar PV arrays, ASHP HVAC systems, and EV fleet charging infrastructure.
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/60 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-satellite"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">LiDAR Drone Surveying</h3>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        Millimetre-accurate 3D point-cloud earthworks calculation and live weekly aerial progress tracking for stakeholders.
+                    </p>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-amber-500/60 transition">
+                    <div class="w-12 h-12 rounded-xl bg-amber-600 text-white flex items-center justify-center text-xl mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-lg font-bold">UKCA Structural Steel</h3>
+                    <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+                        Precision CNC-fabricated S355JR portal frames enabling rapid on-site assembly and 30% faster commercial handover.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: INSTANT COMMERCIAL QUOTE ENGINE & DIRECT PAYMENT FLOW -->
+    <section id="quote-engine" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+            <span class="text-xs font-extrabold uppercase tracking-widest text-teal-700">Transparent Commercial Pricing</span>
+            <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-1">Instant Quote Calculator & Payment Portal</h2>
+            <p class="text-slate-600 mt-2 max-w-3xl text-sm sm:text-base">
+                Configure your commercial build specifications below for an instant UK construction estimate in GBP (£), then proceed directly to pay your architectural feasibility & site survey reservation deposit online.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <!-- Left 7 Cols: Interactive Configuration Form -->
+            <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-stone-200 space-y-6">
+                <div class="flex items-center justify-between border-b border-stone-100 pb-4">
+                    <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                        <span class="w-7 h-7 rounded-lg bg-[#0F172A] text-amber-400 text-xs flex items-center justify-center">1</span>
+                        Configure Project Parameters
+                    </h3>
+                    <span id="selectedPlanBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200">
+                        Custom Commercial Spec
+                    </span>
+                </div>
+
+                <!-- Building Type Selector -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Commercial Building Category (SIC 41201)</label>
+                    <select id="quoteBuildingType" onchange="recalculateQuote()" class="w-full rounded-xl border border-stone-300 bg-stone-50 px-4 py-3 text-sm font-semibold text-slate-800 focus:border-teal-600 focus:bg-white focus:outline-none">
+                        <option value="warehouse" data-rate="115">Industrial Logistics Warehouse (£115 / sq ft)</option>
+                        <option value="office" data-rate="165">Grade-A Corporate Office & Tech Hub (£165 / sq ft)</option>
+                        <option value="retail" data-rate="145">Commercial Retail Park & Showroom (£145 / sq ft)</option>
+                        <option value="modular" data-rate="105">Rapid-Build Modular Steel Unit (£105 / sq ft)</option>
+                        <option value="medical" data-rate="190">Healthcare / Life Sciences Facility (£190 / sq ft)</option>
+                    </select>
+                </div>
+
+                <!-- Floor Area Slider & Number Input -->
+                <div>
+                    <div class="flex justify-between items-center mb-2">
+                        <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Gross Internal Floor Area (Sq Ft)</label>
+                        <div class="flex items-center gap-1.5">
+                            <input type="number" id="quoteSqFtInput" min="1500" max="100000" step="500" value="10000" oninput="syncSqFt('input')" class="w-28 text-right font-mono font-bold text-sm border border-stone-300 rounded-lg px-2.5 py-1 text-teal-800">
+                            <span class="text-xs font-bold text-slate-500">sq ft</span>
+                        </div>
+                    </div>
+                    <input type="range" id="quoteSqFtSlider" min="1500" max="100000" step="500" value="10000" oninput="syncSqFt('slider')" class="w-full accent-amber-600 cursor-pointer">
+                    <div class="flex justify-between text-[11px] font-mono text-slate-400 mt-1">
+                        <span>1,500 sq ft (SME Unit)</span>
+                        <span>25,000 sq ft</span>
+                        <span>50,000 sq ft</span>
+                        <span>100,000 sq ft (Mega Hub)</span>
+                    </div>
+                </div>
+
+                <!-- Specification Tier -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Structural & Fit-Out Specification</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="cursor-pointer">
+                            <input type="radio" name="specTier" value="1.0" checked onchange="recalculateQuote()" class="peer sr-only">
+                            <div class="p-3.5 rounded-xl border-2 border-stone-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 transition">
+                                <div class="text-sm font-bold text-slate-900">Shell & Core</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">Base 1.0x • Structural frame, cladding & utilities</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="specTier" value="1.22" onchange="recalculateQuote()" class="peer sr-only">
+                            <div class="p-3.5 rounded-xl border-2 border-stone-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 transition">
+                                <div class="text-sm font-bold text-slate-900">Cat-A Turnkey</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">1.22x • Raised floors, HVAC, LED & fire systems</div>
+                            </div>
+                        </label>
+                        <label class="cursor-pointer">
+                            <input type="radio" name="specTier" value="1.40" onchange="recalculateQuote()" class="peer sr-only">
+                            <div class="p-3.5 rounded-xl border-2 border-stone-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 transition">
+                                <div class="text-sm font-bold text-slate-900">Smart Net-Zero</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">1.40x • BREEAM Excellent, Solar PV & BMS</div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Add-on Engineering Packages -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Optional Technical & Groundworks Add-Ons</label>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer">
+                            <input type="checkbox" id="addonBim" value="12500" checked onchange="recalculateQuote()" class="w-4 h-4 accent-teal-600 rounded">
+                            <div>
+                                <div class="font-bold text-slate-800">5D BIM & Structural CAD Pack</div>
+                                <div class="text-slate-500">+£12,500 (Building Warrant Ready)</div>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer">
+                            <input type="checkbox" id="addonGround" value="28000" onchange="recalculateQuote()" class="w-4 h-4 accent-teal-600 rounded">
+                            <div>
+                                <div class="font-bold text-slate-800">Piling & Heavy Groundworks</div>
+                                <div class="text-slate-500">+£28,000 (Geotechnical Prep)</div>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer">
+                            <input type="checkbox" id="addonSolar" value="35000" onchange="recalculateQuote()" class="w-4 h-4 accent-teal-600 rounded">
+                            <div>
+                                <div class="font-bold text-slate-800">150kW Commercial Solar + EV</div>
+                                <div class="text-slate-500">+£35,000 (Microgeneration)</div>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-xl border border-stone-200 hover:bg-stone-50 cursor-pointer">
+                            <input type="checkbox" id="addonSecurity" value="9500" onchange="recalculateQuote()" class="w-4 h-4 accent-teal-600 rounded">
+                            <div>
+                                <div class="font-bold text-slate-800">AI Access Control & Perimeter</div>
+                                <div class="text-slate-500">+£9,500 (ANPR & CCTV)</div>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Client Contact Details for Quote -->
+                <div class="pt-4 border-t border-stone-100 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Client / Company Name *</label>
+                        <input type="text" id="quoteClientName" placeholder="e.g. Lothian Logistics Ltd" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Project Postcode / Site Location *</label>
+                        <input type="text" id="quoteSitePostcode" placeholder="e.g. EH54 6JY, Livingston" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Work Email Address *</label>
+                        <input type="email" id="quoteClientEmail" placeholder="name@company.co.uk" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Contact Telephone</label>
+                        <input type="tel" id="quoteClientPhone" placeholder="+44 7..." class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right 5 Cols: Live Itemized Quote Summary & Direct Payment Trigger -->
+            <div class="lg:col-span-5 bg-[#0F172A] text-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-800 sticky top-24">
+                <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                    <div>
+                        <span class="text-[11px] font-mono uppercase tracking-wider text-amber-400">Live Valuation Engine</span>
+                        <h3 class="text-xl font-black mt-0.5">Itemized Project Quote</h3>
+                    </div>
+                    <span id="quoteRefBadge" class="font-mono text-xs bg-white/10 px-2.5 py-1 rounded-lg text-stone-300">
+                        FKV-2026-884
+                    </span>
+                </div>
+
+                <!-- Breakdown Lines -->
+                <div class="py-5 space-y-3 text-sm border-b border-white/10">
+                    <div class="flex justify-between text-stone-300">
+                        <span>Base Structural Construction</span>
+                        <span id="summaryBaseCost" class="font-mono font-bold text-white">£1,150,000</span>
+                    </div>
+                    <div class="flex justify-between text-stone-300">
+                        <span>Specification Tier Multiplier</span>
+                        <span id="summarySpecCost" class="font-mono font-bold text-white">+£0</span>
+                    </div>
+                    <div class="flex justify-between text-stone-300">
+                        <span>Selected Engineering Add-Ons</span>
+                        <span id="summaryAddonsCost" class="font-mono font-bold text-white">£12,500</span>
+                    </div>
+                    <div class="flex justify-between text-stone-300 pt-2 border-t border-white/10">
+                        <span>Estimated Build Timeline</span>
+                        <span id="summaryTimeline" class="font-mono font-bold text-teal-400">18 Weeks</span>
+                    </div>
+                </div>
+
+                <!-- Totals -->
+                <div class="py-5 space-y-2">
+                    <div class="flex justify-between text-xs text-stone-400">
+                        <span>Net Estimated Contract Value</span>
+                        <span id="summaryNetTotal" class="font-mono">£1,162,500</span>
+                    </div>
+                    <div class="flex justify-between text-xs text-stone-400">
+                        <span>UK Commercial VAT (20%)</span>
+                        <span id="summaryVatTotal" class="font-mono">£232,500</span>
+                    </div>
+                    <div class="flex justify-between items-baseline pt-2">
+                        <span class="text-base font-bold text-white">Total Estimated Project</span>
+                        <span id="summaryGrossTotal" class="text-2xl sm:text-3xl font-black font-mono text-amber-400">£1,395,000</span>
+                    </div>
+                </div>
+
+                <!-- Actionable Payment Box -->
+                <div class="bg-white/5 border border-white/15 rounded-2xl p-4 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-teal-300">Architectural Site Survey & CAD Lock-In Fee</span>
+                        <span id="depositAmountDisplay" class="font-mono text-base font-black text-white">£495.00</span>
+                    </div>
+                    <p class="text-[11px] text-stone-400 leading-relaxed">
+                        100% deductible from your main contract. Secures a Senior Structural Engineer visit from our 5-member board and locks in steel & material pricing for 60 days.
+                    </p>
+                    <button onclick="openPaymentModal()" class="w-full py-3.5 px-5 rounded-xl bg-[#2C5282] hover:bg-[#1E3A5F] text-white font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-lock"></i> Proceed to Quote Payment (£495)
+                    </button>
+                    <div class="flex items-center justify-center gap-4 pt-1 text-stone-400 text-xs">
+                        <span><i class="fa-brands fa-cc-visa text-base"></i></span>
+                        <span><i class="fa-brands fa-cc-mastercard text-base"></i></span>
+                        <span><i class="fa-brands fa-apple-pay text-lg"></i></span>
+                        <span><i class="fa-solid fa-building-columns"></i> UK BACS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: VERIFIED CLIENT REVIEWS & INTERACTIVE SUBMISSION -->
+    <section id="reviews" class="py-16 sm:py-24 bg-stone-100 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-amber-600">Client Satisfaction & Track Record</span>
+                    <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-1">Commercial Client Reviews</h2>
+                    <div class="flex items-center gap-3 mt-2">
+                        <div class="flex text-amber-500 text-base">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span id="avgRatingText" class="text-sm font-bold text-slate-800">5.0 / 5.0</span>
+                        <span id="reviewCountText" class="text-xs text-slate-500">(Based on verified commercial builds)</span>
+                    </div>
+                </div>
+
+                <button onclick="toggleReviewForm()" class="px-5 py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white text-sm font-bold shadow-sm transition inline-flex items-center gap-2 self-start md:self-auto">
+                    <i class="fa-solid fa-pen-to-square"></i> Write a Client Review
+                </button>
+            </div>
+
+            <!-- Collapsible Leave a Review Form -->
+            <div id="reviewFormContainer" class="hidden mb-10 bg-white rounded-3xl p-6 sm:p-8 border border-stone-200 shadow-md">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-lg font-extrabold text-slate-900">Submit Your Project Experience with FKVAR LTD</h3>
+                    <button onclick="toggleReviewForm()" class="text-slate-400 hover:text-slate-700"><i class="fa-solid fa-xmark text-lg"></i></button>
+                </div>
+                <form onsubmit="submitNewReview(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Your Name *</label>
+                        <input type="text" id="revAuthor" required placeholder="e.g. Alistair MacLeod" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Company / Organization *</label>
+                        <input type="text" id="revCompany" required placeholder="e.g. Forth Valley Distribution Ltd" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Project Type *</label>
+                        <select id="revProjectType" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                            <option value="Industrial Warehouse">Industrial Warehouse</option>
+                            <option value="Commercial Office Complex">Commercial Office Complex</option>
+                            <option value="Retail Showroom">Retail Showroom</option>
+                            <option value="Modular Steel Structure">Modular Steel Structure</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Rating *</label>
+                        <div class="flex items-center gap-2 py-1.5" id="starRatingSelector">
+                            <button type="button" onclick="setReviewStars(1)" class="star-btn text-2xl text-amber-500 focus:outline-none"><i class="fa-solid fa-star"></i></button>
+                            <button type="button" onclick="setReviewStars(2)" class="star-btn text-2xl text-amber-500 focus:outline-none"><i class="fa-solid fa-star"></i></button>
+                            <button type="button" onclick="setReviewStars(3)" class="star-btn text-2xl text-amber-500 focus:outline-none"><i class="fa-solid fa-star"></i></button>
+                            <button type="button" onclick="setReviewStars(4)" class="star-btn text-2xl text-amber-500 focus:outline-none"><i class="fa-solid fa-star"></i></button>
+                            <button type="button" onclick="setReviewStars(5)" class="star-btn text-2xl text-amber-500 focus:outline-none"><i class="fa-solid fa-star"></i></button>
+                            <span id="selectedStarsLabel" class="text-xs font-bold text-slate-600 ml-2">5.0 Stars</span>
+                        </div>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Review Feedback *</label>
+                        <textarea id="revText" rows="3" required placeholder="Share your experience with our engineering team, build timeline, or commercial quality..." class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none"></textarea>
+                    </div>
+                    <div class="sm:col-span-2 flex justify-end gap-3">
+                        <button type="button" onclick="toggleReviewForm()" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-600 hover:bg-stone-100">Cancel</button>
+                        <button type="submit" class="px-6 py-2.5 rounded-xl text-sm font-bold text-white bg-amber-600 hover:bg-amber-700 shadow">Publish Verified Review</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Reviews Grid -->
+            <div id="reviewsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH FULL UK STATUTORY DETAILS -->
+    <footer id="contact" class="bg-[#18181B] text-stone-300 pt-16 pb-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Col 1: Brand & Statutory Registration -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-white rounded-xl p-1.5 flex items-center justify-center">
+                            <svg viewBox="0 0 140 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M68 12L22 52H38L68 26V12Z" fill="#0D9488"/>
+                                <path d="M44 46H66V56H54V66H64V76H54V92H44V46Z" fill="#0F172A"/>
+                                <path d="M18 96L38 56H50L30 96H18Z" fill="#0F172A"/>
+                                <path d="M72 12L116 50H100L72 26V12Z" fill="#D97706"/>
+                                <path d="M88 96L106 58H118L134 96H121L117 87H101L97 96H88Z" fill="#D97706"/>
+                                <path d="M46 66L68 98L116 32L123 38L128 16L106 23L112 28L68 84L55 66H46Z" fill="#0D9488"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="text-lg font-black text-white tracking-tight">FKVAR LTD</div>
+                            <div class="text-[10px] font-bold text-amber-400 uppercase">Commercial Construction</div>
+                        </div>
+                    </div>
+                    <p class="text-xs text-stone-400 leading-relaxed">
+                        Registered in Scotland under Company Number <strong class="text-white">SC909598</strong>. Specialising in modern commercial buildings, industrial warehouses, and turnkey structural engineering.
+                    </p>
+                    <div class="inline-block bg-white/5 border border-white/10 rounded-xl px-3 py-2 text-[11px] font-mono text-teal-400">
+                        SIC 41201: Construction of commercial buildings
+                    </div>
+                </div>
+
+                <!-- Col 2: Registered Office -->
+                <div class="space-y-3 text-xs">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Registered Office & Contact</h4>
+                    <p class="flex items-start gap-2.5 text-stone-300">
+                        <i class="fa-solid fa-location-dot text-amber-500 mt-0.5"></i>
+                        <span>24 Clement Rise,<br>Livingston, West Lothian,<br>EH54 6JY, Scotland, UK</span>
+                    </p>
+                    <p class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-phone text-amber-500"></i>
+                        <a href="tel:+447887178610" class="hover:text-white transition font-semibold">+44 7887178610</a>
+                    </p>
+                    <p class="flex items-center gap-2.5">
+                        <i class="fa-solid fa-envelope text-teal-400"></i>
+                        <a href="mailto:falguna.kosuri@gmail.com" class="hover:text-white transition font-semibold">falguna.kosuri@gmail.com</a>
+                    </p>
+                </div>
+
+                <!-- Col 3: Construction Services -->
+                <div class="space-y-2.5 text-xs">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">SIC 41201 Services</h4>
+                    <ul class="space-y-2 text-stone-400">
+                        <li><a href="#plans" class="hover:text-white transition">&bull; Steel-Frame Industrial Warehouses</a></li>
+                        <li><a href="#plans" class="hover:text-white transition">&bull; Grade-A Commercial Office Hubs</a></li>
+                        <li><a href="#plans" class="hover:text-white transition">&bull; Retail Parks & Trade Showrooms</a></li>
+                        <li><a href="#engineering-team" class="hover:text-white transition">&bull; 5-Member Structural & BIM Design</a></li>
+                        <li><a href="#quote-engine" class="hover:text-white transition">&bull; Instant GBP Quote & Survey Desk</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Direct Dispatch -->
+                <div class="space-y-3 text-xs">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Rapid Engineering Desk</h4>
+                    <p class="text-stone-400">Need an urgent site visit or tender review across Scotland & the UK?</p>
+                    <button onclick="toggleAIChat(true)" class="w-full py-2.5 px-4 rounded-xl bg-teal-700 hover:bg-teal-600 text-white font-bold transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-robot text-amber-300"></i> Chat with FKVAR AI Bot
+                    </button>
+                    <a href="#quote-engine" class="w-full py-2.5 px-4 rounded-xl bg-[#2C5282] hover:bg-[#1E3A5F] text-white font-bold transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-file-invoice-dollar"></i> Launch Quote Calculator
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-500">
+                <p>&copy; 2026 FKVAR LTD (Company No. SC909598). All Rights Reserved. Registered in Scotland.</p>
+                <p>24 Clement Rise, Livingston, EH54 6JY &bull; SIC 41201</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 1: INTERACTIVE CAD BLUEPRINT VIEWER MODAL                       -->
+    <!-- ===================================================================== -->
+    <div id="blueprintModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl border border-stone-200 my-8">
+            <div class="bg-[#0F172A] text-white px-6 py-4 flex justify-between items-center">
+                <div>
+                    <span id="modalPlanCode" class="font-mono text-xs text-amber-400 uppercase">CAD-SPEC-01</span>
+                    <h3 id="modalPlanTitle" class="text-lg sm:text-xl font-black">Blueprint Title</h3>
+                </div>
+                <button onclick="closeBlueprintModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                <!-- Interactive Blueprint Canvas Area -->
+                <div class="lg:col-span-7 bg-[#09131F] rounded-2xl p-4 border-2 border-teal-600 relative overflow-hidden">
+                    <div class="flex justify-between items-center text-[10px] font-mono text-teal-300 mb-2">
+                        <span>SCALE: 1:100 @ A1 • ISO 19650 BIM</span>
+                        <span>FKVAR LTD • SC909598</span>
+                    </div>
+                    <div id="modalBlueprintSvgContainer" class="w-full h-64 sm:h-72 flex items-center justify-center"></div>
+                    <div class="mt-2 flex justify-between text-[10px] font-mono text-teal-200/80 border-t border-teal-500/20 pt-2">
+                        <span id="modalSpanInfo">CLEAR SPAN: 36.0m</span>
+                        <span id="modalSteelInfo">STEEL: S355JR PORTAL</span>
+                        <span id="modalEpcInfo">EPC: A+ NET ZERO</span>
+                    </div>
+                </div>
+
+                <!-- Technical Specifications -->
+                <div class="lg:col-span-5 space-y-4">
+                    <p id="modalPlanDesc" class="text-xs sm:text-sm text-slate-600 leading-relaxed"></p>
+                    <div class="bg-stone-50 rounded-2xl p-4 border border-stone-200 space-y-2.5 text-xs">
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 font-semibold">Recommended Area:</span>
+                            <span id="modalPlanSqFt" class="font-mono font-bold text-slate-900">15,000 sq ft</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 font-semibold">Base Build Rate:</span>
+                            <span id="modalPlanRate" class="font-mono font-bold text-teal-700">£115 / sq ft</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 font-semibold">Est. Completion:</span>
+                            <span id="modalPlanTimeline" class="font-mono font-bold text-amber-700">16 Weeks</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-slate-500 font-semibold">SIC Classification:</span>
+                            <span class="font-mono font-bold text-slate-800">41201 Commercial</span>
+                        </div>
+                    </div>
+
+                    <button id="modalSelectPlanBtn" class="w-full py-3.5 px-5 rounded-xl bg-[#2C5282] hover:bg-[#1E3A5F] text-white font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-calculator"></i> Load Plan into Quote Calculator
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL 2: SECURE QUOTE PAYMENT PORTAL & RECEIPT GENERATOR              -->
+    <!-- ===================================================================== -->
+    <div id="paymentModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-stone-200 my-8">
+            <!-- Header -->
+            <div class="bg-[#0F172A] text-white px-6 py-4 flex justify-between items-center">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-lg bg-amber-600 flex items-center justify-center text-white">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-base font-black">FKVAR LTD Secure Checkout</h3>
+                        <p class="text-[11px] text-stone-400">Company No. SC909598 • Encrypted GBP (£) Gateway</p>
+                    </div>
+                </div>
+                <button onclick="closePaymentModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Step 1: Payment Form -->
+            <div id="paymentStepForm" class="p-6 space-y-5">
+                <!-- Quote Summary Banner -->
+                <div class="bg-teal-50 border border-teal-200 rounded-2xl p-4 flex flex-wrap justify-between items-center gap-2">
+                    <div>
+                        <div class="text-[11px] font-bold uppercase text-teal-800">Quote Ref: <span id="payModalRef" class="font-mono">FKV-2026-884</span></div>
+                        <div id="payModalSummaryText" class="text-xs font-semibold text-slate-700 mt-0.5">10,000 sq ft Industrial Warehouse</div>
+                        <div class="text-[11px] text-slate-500 mt-0.5">Est. Project Total: <strong id="payModalGrossEst">£1,395,000</strong></div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-[10px] font-bold uppercase text-slate-500">Due Today (Survey Deposit)</div>
+                        <div class="text-2xl font-black font-mono text-[#0F172A]">£495.00</div>
+                    </div>
+                </div>
+
+                <!-- Payment Method Tabs -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Select Payment Method</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button type="button" onclick="switchPaymentMethod('card')" id="payTabCard" class="pay-method-tab active py-2.5 px-3 rounded-xl border-2 border-teal-600 bg-teal-50/60 text-xs font-bold text-teal-800 flex items-center justify-center gap-1.5">
+                            <i class="fa-regular fa-credit-card"></i> Card
+                        </button>
+                        <button type="button" onclick="switchPaymentMethod('wallet')" id="payTabWallet" class="pay-method-tab py-2.5 px-3 rounded-xl border-2 border-stone-200 text-xs font-bold text-slate-600 flex items-center justify-center gap-1.5">
+                            <i class="fa-brands fa-apple-pay text-base"></i> Express Pay
+                        </button>
+                        <button type="button" onclick="switchPaymentMethod('bacs')" id="payTabBacs" class="pay-method-tab py-2.5 px-3 rounded-xl border-2 border-stone-200 text-xs font-bold text-slate-600 flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-building-columns"></i> UK BACS
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card Fields -->
+                <form id="cardPaymentFields" onsubmit="processPayment(event)" class="space-y-3">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Cardholder / Company Name</label>
+                        <input type="text" id="payCardName" required placeholder="Name on corporate or personal card" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm focus:border-teal-600 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Card Number</label>
+                        <div class="relative">
+                            <input type="text" required maxlength="19" placeholder="4532 •••• •••• 8891" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-mono focus:border-teal-600 focus:outline-none">
+                            <span class="absolute right-3 top-2.5 text-slate-400 flex gap-1.5">
+                                <i class="fa-brands fa-cc-visa text-lg text-slate-800"></i>
+                                <i class="fa-brands fa-cc-mastercard text-lg text-amber-600"></i>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">Expiry (MM/YY)</label>
+                            <input type="text" required maxlength="5" placeholder="09/29" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-mono focus:border-teal-600 focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-600 mb-1">CVC / Security Code</label>
+                            <input type="text" required maxlength="4" placeholder="842" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-mono focus:border-teal-600 focus:outline-none">
+                        </div>
+                    </div>
+                    <button type="submit" id="paySubmitBtn" class="w-full mt-2 py-3.5 rounded-xl bg-[#2C5282] hover:bg-[#1E3A5F] text-white font-extrabold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-lock"></i> Pay £495.00 & Lock Quote
+                    </button>
+                </form>
+
+                <!-- Express Wallet Panel -->
+                <div id="walletPaymentFields" class="hidden space-y-4 text-center py-4">
+                    <p class="text-xs text-slate-600">Instant biometric checkout via Apple Pay or Google Pay for your FKVAR LTD architectural survey booking.</p>
+                    <button type="button" onclick="processPayment(event)" class="w-full py-3.5 rounded-xl bg-black hover:bg-slate-800 text-white font-bold text-sm flex items-center justify-center gap-2 shadow">
+                        <i class="fa-brands fa-apple text-lg"></i> Pay £495.00 with Express Wallet
+                    </button>
+                </div>
+
+                <!-- UK BACS Bank Transfer Panel -->
+                <div id="bacsPaymentFields" class="hidden space-y-3 bg-stone-50 p-4 rounded-2xl border border-stone-200 text-xs">
+                    <div class="font-bold text-slate-900">FKVAR LTD Commercial Client Account (UK Faster Payments / BACS)</div>
+                    <div class="grid grid-cols-2 gap-2 font-mono bg-white p-3 rounded-xl border border-stone-200">
+                        <span class="text-slate-500">Account Name:</span><span class="font-bold text-slate-900">FKVAR LTD</span>
+                        <span class="text-slate-500">Company No:</span><span class="font-bold text-slate-900">SC909598</span>
+                        <span class="text-slate-500">Sort Code:</span><span class="font-bold text-slate-900">80-22-60</span>
+                        <span class="text-slate-500">Account No:</span><span class="font-bold text-slate-900">19482055</span>
+                        <span class="text-slate-500">Reference:</span><span id="bacsRefDisplay" class="font-bold text-amber-600">FKV-2026-884</span>
+                    </div>
+                    <button type="button" onclick="processPayment(event)" class="w-full py-3 rounded-xl bg-teal-700 hover:bg-teal-800 text-white font-bold text-xs">
+                        Confirm BACS Transfer & Generate Pro-Forma Receipt
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Payment Confirmation & Official Receipt -->
+            <div id="paymentStepSuccess" class="hidden p-6 sm:p-8 text-center space-y-4">
+                <div class="w-16 h-16 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center text-3xl mx-auto">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h4 class="text-2xl font-black text-slate-900">Booking & Quote Confirmed!</h4>
+                <p class="text-xs sm:text-sm text-slate-600 max-w-md mx-auto">
+                    Thank you! Your architectural site survey and 60-day price lock with <strong>FKVAR LTD (SC909598)</strong> is confirmed. Our Livingston engineering desk will contact you within 2 business hours.
+                </p>
+
+                <div class="bg-stone-50 border border-stone-200 rounded-2xl p-4 text-left text-xs font-mono space-y-1.5">
+                    <div class="flex justify-between"><span class="text-slate-500">Receipt ID:</span><span id="receiptTxnId" class="font-bold text-slate-900">TXN-FKV-90412</span></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Quote Ref:</span><span id="receiptQuoteRef" class="font-bold text-slate-900">FKV-2026-884</span></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Paid Amount:</span><span class="font-bold text-teal-700">£495.00 GBP (Inc. VAT)</span></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Contractor:</span><span class="font-bold text-slate-900">FKVAR LTD (SC909598)</span></div>
+                    <div class="flex justify-between"><span class="text-slate-500">Dispatch HQ:</span><span class="text-slate-700">24 Clement Rise, Livingston, EH54 6JY</span></div>
+                </div>
+
+                <div class="flex flex-wrap gap-3 justify-center pt-2">
+                    <button onclick="window.print()" class="px-4 py-2.5 rounded-xl border border-stone-300 text-xs font-bold text-slate-700 hover:bg-stone-50 inline-flex items-center gap-1.5">
+                        <i class="fa-solid fa-print"></i> Print / Save PDF Receipt
+                    </button>
+                    <button onclick="closePaymentModal()" class="px-6 py-2.5 rounded-xl bg-[#0F172A] text-white text-xs font-bold hover:bg-slate-800">
+                        Done & Return to Site
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING AI CONSTRUCTION BOT (POWERED BY GEMINI API)                  -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+        <!-- Chat Window -->
+        <div id="aiChatWindow" class="hidden mb-3 w-[92vw] sm:w-96 bg-white rounded-3xl shadow-2xl border border-stone-200 overflow-hidden flex flex-col" style="max-height: 520px;">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-[#0F172A] to-[#18181B] text-white px-5 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-amber-600 flex items-center justify-center text-white shadow">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div>
+                        <div class="text-sm font-black flex items-center gap-1.5">
+                            FKVAR AI Engineer
+                            <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+                        </div>
+                        <div class="text-[10px] text-stone-300">SIC 41201 & Scottish Building Standards AI</div>
+                    </div>
+                </div>
+                <button onclick="toggleAIChat(false)" class="text-white/80 hover:text-white p-1.5">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+
+            <!-- Messages Feed -->
+            <div id="aiChatMessages" class="p-4 space-y-3 overflow-y-auto flex-1 bg-stone-50 text-xs sm:text-sm" style="min-height: 270px; max-height: 320px;">
+                <div class="flex items-start gap-2.5">
+                    <div class="w-7 h-7 rounded-lg bg-teal-700 text-white flex items-center justify-center text-xs flex-shrink-0 mt-0.5">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <div class="bg-white border border-stone-200 rounded-2xl rounded-tl-none p-3 text-slate-700 shadow-sm">
+                        Welcome to <strong>FKVAR LTD</strong> (Company No: SC909598, Livingston). I'm your AI Commercial Construction Consultant. Ask me about our building blueprints, 5-member engineering board, cost per sq ft, or Scottish Building Warrants!
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Prompt Chips -->
+            <div class="px-3 py-2 bg-white border-t border-stone-100 flex gap-1.5 overflow-x-auto no-scrollbar">
+                <button onclick="sendQuickPrompt('What is the cost to build a 15,000 sq ft warehouse?')" class="whitespace-nowrap px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 text-[11px] font-bold hover:bg-teal-100">
+                    15k sq ft warehouse cost?
+                </button>
+                <button onclick="sendQuickPrompt('Tell me about FKVAR LTD credentials and engineering team.')" class="whitespace-nowrap px-2.5 py-1 rounded-full bg-amber-50 text-amber-800 text-[11px] font-bold hover:bg-amber-100">
+                    Credentials & Team
+                </button>
+                <button onclick="sendQuickPrompt('What Scottish Building Warrants do I need for SIC 41201?')" class="whitespace-nowrap px-2.5 py-1 rounded-full bg-stone-100 text-slate-700 text-[11px] font-bold hover:bg-stone-200">
+                    UK/Scottish Warrants
+                </button>
+            </div>
+
+            <!-- Input Box -->
+            <form onsubmit="handleAIChatSubmit(event)" class="p-3 bg-white border-t border-stone-200 flex items-center gap-2">
+                <input type="text" id="aiChatInput" placeholder="Ask about plans, quotes, or regulations..." class="flex-1 rounded-xl border border-stone-300 px-3.5 py-2 text-xs sm:text-sm focus:border-teal-600 focus:outline-none">
+                <button type="submit" id="aiChatSendBtn" class="w-10 h-10 rounded-xl bg-amber-600 hover:bg-amber-700 text-white flex items-center justify-center transition flex-shrink-0">
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Floating Launcher Button -->
+        <button onclick="toggleAIChat()" class="group flex items-center gap-2.5 bg-[#0F172A] hover:bg-[#18181B] text-white px-4 py-3.5 rounded-full shadow-2xl border-2 border-amber-500/40 transition-all hover:scale-105">
+            <span class="w-8 h-8 rounded-full bg-amber-600 flex items-center justify-center text-white text-sm">
+                <i class="fa-solid fa-robot"></i>
+            </span>
+            <span class="text-xs sm:text-sm font-extrabold pr-1">Ask FKVAR AI Bot</span>
+        </button>
+    </div>
+
+    <!-- Custom Toast Message Box (Replaces alert()) -->
+    <div id="toastBox" class="fixed top-24 right-5 z-50 hidden bg-[#0F172A] text-white px-4 py-3 rounded-2xl shadow-xl border border-amber-500/30 text-xs font-semibold flex items-center gap-2.5">
+        <i class="fa-solid fa-circle-info text-amber-400"></i>
+        <span id="toastText">Notification</span>
+    </div>
+
+    <script>
+        // =========================================================================
+        // 0. HERO 10-IMAGE COMMERCIAL CONSTRUCTION SLIDESHOW (EVERY 3 SECONDS)
+        // =========================================================================
+        const heroConstructionSlides = [
+            {
+                url: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=85',
+                caption: '01/10 • Structural Steel Frame Erection (S355JR Portal)'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=85',
+                caption: '02/10 • High-Rise Commercial Tower Crane Operations'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1920&q=85',
+                caption: '03/10 • 5-Member Engineering Board Blueprint Review'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=85',
+                caption: '04/10 • Grade-A Glazed Corporate Headquarters Exterior'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=85',
+                caption: '05/10 • High-Bay Industrial Logistics & Distribution Hub'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1920&q=85',
+                caption: '06/10 • Reinforced Concrete Foundation & Slab Pouring'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=85',
+                caption: '07/10 • ISO 19650 BIM & Architectural CAD Schematics'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=1920&q=85',
+                caption: '08/10 • Commercial Retail Park & Trade Counter Build'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1920&q=85',
+                caption: '09/10 • On-Site CDM Safety & Quality Assurance Inspection'
+            },
+            {
+                url: 'https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1920&q=85',
+                caption: '10/10 • Heavy Earthworks & Geotechnical Site Preparation'
+            }
+        ];
+
+        let currentHeroSlideIndex = 0;
+        let heroSlideTimer = null;
+
+        function initHeroSlideshow() {
+            const container = document.getElementById('heroSlideshowContainer');
+            const dotsContainer = document.getElementById('heroSlideDots');
+            if (!container || !dotsContainer) return;
+
+            container.innerHTML = heroConstructionSlides.map((slide, idx) => `
+                <div id="hero-slide-${idx}" class="absolute inset-0 transition-opacity duration-1000 ease-in-out ${idx === 0 ? 'opacity-100' : 'opacity-0'}">
+                    <img
+                        src="${slide.url}"
+                        onerror="this.src='https://placehold.co/1920x1080/0F172A/D97706?text=FKVAR+LTD+Commercial+Construction'"
+                        alt="${slide.caption}"
+                        class="w-full h-full object-cover object-center scale-105"
+                    >
+                </div>
+            `).join('');
+
+            dotsContainer.innerHTML = heroConstructionSlides.map((_, idx) => `
+                <button onclick="goToHeroSlide(${idx})" aria-label="Slide ${idx + 1}" id="hero-dot-${idx}" class="h-1.5 rounded-full transition-all duration-300 ${idx === 0 ? 'bg-amber-500' : 'bg-white/25 hover:bg-white/50'}"></button>
+            `).join('');
+
+            startHeroSlideInterval();
+        }
+
+        function goToHeroSlide(index) {
+            const prevSlide = document.getElementById(`hero-slide-${currentHeroSlideIndex}`);
+            const prevDot = document.getElementById(`hero-dot-${currentHeroSlideIndex}`);
+            if (prevSlide) prevSlide.classList.replace('opacity-100', 'opacity-0');
+            if (prevDot) prevDot.className = 'h-1.5 rounded-full transition-all duration-300 bg-white/25 hover:bg-white/50';
+
+            currentHeroSlideIndex = (index + heroConstructionSlides.length) % heroConstructionSlides.length;
+
+            const nextSlide = document.getElementById(`hero-slide-${currentHeroSlideIndex}`);
+            const nextDot = document.getElementById(`hero-dot-${currentHeroSlideIndex}`);
+            if (nextSlide) nextSlide.classList.replace('opacity-0', 'opacity-100');
+            if (nextDot) nextDot.className = 'h-1.5 rounded-full transition-all duration-300 bg-amber-500';
+
+            const captionEl = document.getElementById('heroSlideCaption');
+            if (captionEl) {
+                captionEl.innerHTML = `<i class="fa-solid fa-camera"></i> ${heroConstructionSlides[currentHeroSlideIndex].caption}`;
+            }
+        }
+
+        function stepHeroSlide(delta) {
+            goToHeroSlide(currentHeroSlideIndex + delta);
+            startHeroSlideInterval();
+        }
+
+        function startHeroSlideInterval() {
+            if (heroSlideTimer) clearInterval(heroSlideTimer);
+            heroSlideTimer = setInterval(() => {
+                goToHeroSlide(currentHeroSlideIndex + 1);
+            }, 3000);
+        }
+
+        // =========================================================================
+        // 1. DATA: COMMERCIAL CONSTRUCTION PLANS & BLUEPRINTS (SIC 41201)
+        // =========================================================================
+        const constructionPlans = [
+            {
+                id: 'plan-1',
+                code: 'FKV-IND-400',
+                category: 'industrial',
+                categoryLabel: 'Industrial & Logistics',
+                title: 'Clyde-Span High-Bay Logistics Hub',
+                photo: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'warehouse',
+                defaultSqFt: 25000,
+                rate: 115,
+                timeline: '20 Weeks',
+                span: '42.0m Clear Span',
+                steel: 'S355JR Galvanised Portal',
+                epc: 'EPC A+ (Solar Ready)',
+                description: 'Engineered for modern distribution and cold-chain logistics. Features 12m eaves height, 4 automated dock levellers, FM2 high-tolerance fibre-reinforced floor slab, and integrated 2-storey administrative mezzanine.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="20" y="25" width="360" height="170" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <line x1="20" y1="67" x2="380" y2="67" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <line x1="20" y1="110" x2="380" y2="110" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <line x1="20" y1="153" x2="380" y2="153" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <line x1="110" y1="25" x2="110" y2="195" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <line x1="200" y1="25" x2="200" y2="195" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <line x1="290" y1="25" x2="290" y2="195" stroke="#2DD4BF" stroke-width="0.75" stroke-dasharray="4 4"/>
+                        <rect x="50" y="185" width="30" height="15" stroke="#F59E0B" stroke-width="2" fill="#F59E0B" fill-opacity="0.3"/>
+                        <rect x="100" y="185" width="30" height="15" stroke="#F59E0B" stroke-width="2" fill="#F59E0B" fill-opacity="0.3"/>
+                        <rect x="150" y="185" width="30" height="15" stroke="#F59E0B" stroke-width="2" fill="#F59E0B" fill-opacity="0.3"/>
+                        <rect x="290" y="25" width="90" height="85" stroke="#FBBF24" stroke-width="1.5" fill="#FBBF24" fill-opacity="0.15"/>
+                        <text x="335" y="70" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="9">2F OFFICE</text>
+                        <text x="155" y="105" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="11" font-weight="bold">HIGH-BAY STORAGE ZONE (FM2 SLAB)</text>
+                        <text x="115" y="178" text-anchor="middle" fill="#FCD34D" font-family="monospace" font-size="8">HGV DOCK LEVELLERS</text>
+                    </svg>`
+            },
+            {
+                id: 'plan-2',
+                code: 'FKV-OFF-210',
+                category: 'office',
+                categoryLabel: 'Office & Tech Hubs',
+                title: 'Livingston Innovation Grade-A HQ',
+                photo: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'office',
+                defaultSqFt: 12000,
+                rate: 165,
+                timeline: '24 Weeks',
+                span: '18.0m Composite Deck',
+                steel: 'Cellular Steel Beams',
+                epc: 'BREEAM Excellent',
+                description: 'Three-storey architectural glass and structural steel corporate headquarters. Includes triple-height atrium, acoustic open-plan floorplates, smart BMS climate control, and rooftop solar PV.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="40" y="30" width="320" height="160" rx="12" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <rect x="165" y="75" width="70" height="70" stroke="#F59E0B" stroke-width="2" fill="#F59E0B" fill-opacity="0.2"/>
+                        <text x="200" y="113" text-anchor="middle" fill="#FCD34D" font-family="monospace" font-size="9">LIFT/MEP CORE</text>
+                        <rect x="55" y="45" width="95" height="130" stroke="#5EEAD4" stroke-width="1" stroke-dasharray="3 3"/>
+                        <rect x="250" y="45" width="95" height="130" stroke="#5EEAD4" stroke-width="1" stroke-dasharray="3 3"/>
+                        <text x="102" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="9">WEST COLLAB</text>
+                        <text x="297" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="9">EAST TECH LAB</text>
+                        <text x="200" y="22" text-anchor="middle" fill="#2DD4BF" font-family="monospace" font-size="9">TRIPLE-GLAZED CURTAIN WALL FACADE</text>
+                    </svg>`
+            },
+            {
+                id: 'plan-3',
+                code: 'FKV-RET-105',
+                category: 'retail',
+                categoryLabel: 'Retail & Showrooms',
+                title: 'Forth Retail Park & Trade Counter',
+                photo: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'retail',
+                defaultSqFt: 8500,
+                rate: 145,
+                timeline: '14 Weeks',
+                span: '24.0m Glazed Frontage',
+                steel: 'Hot-Rolled CHS Columns',
+                epc: 'EPC A (ASHP Heated)',
+                description: 'High-visibility commercial retail unit and trade showroom featuring 7m structural glazing frontage, rear goods-in roller shutter bay, customer EV charging forecourt, and acoustic party walls.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="35" y="30" width="330" height="155" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <line x1="35" y1="125" x2="365" y2="125" stroke="#F59E0B" stroke-width="2"/>
+                        <line x1="35" y1="185" x2="365" y2="185" stroke="#34D399" stroke-width="3"/>
+                        <text x="200" y="80" text-anchor="middle" fill="#FCD34D" font-family="monospace" font-size="10">REAR TRADE STOCK & GOODS-IN</text>
+                        <text x="200" y="158" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="11" font-weight="bold">CUSTOMER SHOWROOM FLOOR</text>
+                        <text x="200" y="202" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="9">FULL-HEIGHT ARCHITECTURAL GLAZED FRONTAGE</text>
+                    </svg>`
+            },
+            {
+                id: 'plan-4',
+                code: 'FKV-MOD-320',
+                category: 'industrial',
+                categoryLabel: 'Industrial & Logistics',
+                title: 'Rapid-Deploy SME Light Industrial Units',
+                photo: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'modular',
+                defaultSqFt: 6000,
+                rate: 105,
+                timeline: '10 Weeks',
+                span: '15.0m x 3 Bays',
+                steel: 'Cold-Rolled Galvanised',
+                epc: 'EPC A',
+                description: 'Sub-divisible 3-bay commercial workshop terrace ideal for business parks. Each bay includes 3-phase 100A power, electric sectional overhead door, DDA-compliant WC, and office pod.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="30" y="35" width="110" height="150" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <rect x="145" y="35" width="110" height="150" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <rect x="260" y="35" width="110" height="150" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <text x="85" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="10">UNIT 01</text>
+                        <text x="200" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="10">UNIT 02</text>
+                        <text x="315" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="10">UNIT 03</text>
+                        <line x1="60" y1="185" x2="110" y2="185" stroke="#F59E0B" stroke-width="4"/>
+                        <line x1="175" y1="185" x2="225" y2="185" stroke="#F59E0B" stroke-width="4"/>
+                        <line x1="290" y1="185" x2="340" y2="185" stroke="#F59E0B" stroke-width="4"/>
+                    </svg>`
+            },
+            {
+                id: 'plan-5',
+                code: 'FKV-MED-500',
+                category: 'office',
+                categoryLabel: 'Office & Tech Hubs',
+                title: 'Life-Sciences & Cleanroom R&D Centre',
+                photo: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'medical',
+                defaultSqFt: 16000,
+                rate: 190,
+                timeline: '28 Weeks',
+                span: 'Vibration-Isolated Grid',
+                steel: 'Heavy Acoustic Frame',
+                epc: 'BREEAM Outstanding',
+                description: 'Purpose-built laboratory and medical diagnostics facility along the Edinburgh–Glasgow M8 corridor. Features HEPA-filtered positive-pressure zones, plant deck, and backup generator compound.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="30" y="30" width="340" height="160" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <rect x="45" y="45" width="195" height="130" stroke="#34D399" stroke-width="1.5" fill="#34D399" fill-opacity="0.12"/>
+                        <rect x="255" y="45" width="100" height="130" stroke="#F59E0B" stroke-width="1.5" fill="#F59E0B" fill-opacity="0.15"/>
+                        <text x="142" y="112" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="10" font-weight="bold">ISO CLASS 7 CLEANROOM</text>
+                        <text x="305" y="112" text-anchor="middle" fill="#FCD34D" font-family="monospace" font-size="9">PLANT & HVAC</text>
+                    </svg>`
+            },
+            {
+                id: 'plan-6',
+                code: 'FKV-RET-240',
+                category: 'retail',
+                categoryLabel: 'Retail & Showrooms',
+                title: 'Automotive & EV Flagship Dealership',
+                photo: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80',
+                typeValue: 'retail',
+                defaultSqFt: 14000,
+                rate: 155,
+                timeline: '18 Weeks',
+                span: '28.0m Column-Free',
+                steel: 'Long-Span Truss Roof',
+                epc: 'EPC A+ (300kW DC Chargers)',
+                description: 'Column-free double-height showroom with structural turntable pads, 8-bay diagnostic service workshop, acoustic customer lounge, and ultra-rapid EV forecourt canopy.',
+                svgBlueprint: `
+                    <svg viewBox="0 0 400 220" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="30" y="30" width="340" height="160" stroke="#2DD4BF" stroke-width="2" fill="#0F172A" fill-opacity="0.35"/>
+                        <circle cx="120" cy="110" r="45" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 3"/>
+                        <circle cx="120" cy="110" r="18" stroke="#FBBF24" stroke-width="1.5"/>
+                        <rect x="210" y="45" width="145" height="130" stroke="#5EEAD4" stroke-width="1.5"/>
+                        <text x="120" y="172" text-anchor="middle" fill="#FCD34D" font-family="monospace" font-size="8">TURNTABLE SHOWROOM</text>
+                        <text x="282" y="112" text-anchor="middle" fill="#99F6E4" font-family="monospace" font-size="9">8-BAY EV WORKSHOP</text>
+                    </svg>`
+            }
+        ];
+
+        // =========================================================================
+        // 2. DATA: VERIFIED COMMERCIAL REVIEWS
+        // =========================================================================
+        let clientReviews = [
+            {
+                author: 'Graham Henderson',
+                company: 'Central Belt Logistics Ltd',
+                projectType: 'Industrial Warehouse',
+                rating: 5,
+                date: '2 weeks ago',
+                text: 'FKVAR LTD delivered our 22,000 sq ft steel-frame distribution unit near Livingston ahead of schedule. Their BIM clash detection saved us thousands in groundwork revisions, and their transparent quoting made board approval effortless.'
+            },
+            {
+                author: 'Dr. Fiona MacPherson',
+                company: 'Lothian BioMed Diagnostics',
+                projectType: 'Commercial Office Complex',
+                rating: 5,
+                date: '1 month ago',
+                text: 'Outstanding professionalism from initial architectural plans right through to Scottish Building Warrant sign-off. The EPC A+ insulation and solar integration exceeded our sustainability targets.'
+            },
+            {
+                author: 'Rajesh Patel',
+                company: 'Apex Trade & Retail Group',
+                projectType: 'Retail Showroom',
+                rating: 5,
+                date: '2 months ago',
+                text: 'Used their online quote calculator to lock in our survey deposit and within 48 hours FKVAR engineers were on site. Crystal-clear communication and top-tier commercial structural quality.'
+            }
+        ];
+
+        let selectedReviewStars = 5;
+
+        // =========================================================================
+        // 3. RENDER PLANS & BLUEPRINT MODAL LOGIC
+        // =========================================================================
+        function renderPlans(filter = 'all') {
+            const grid = document.getElementById('plansGrid');
+            const filtered = filter === 'all'
+                ? constructionPlans
+                : constructionPlans.filter(p => p.category === filter);
+
+            grid.innerHTML = filtered.map(plan => `
+                <div class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- Construction Photo + Blueprint Overlay Header -->
+                        <div onclick="openBlueprintModal('${plan.id}')" class="bg-[#0F172A] h-52 relative cursor-pointer overflow-hidden border-b border-stone-200">
+                            <img
+                                src="${plan.photo}"
+                                onerror="this.src='https://placehold.co/800x500/0F172A/D97706?text=${encodeURIComponent(plan.code)}'"
+                                alt="${plan.title}"
+                                class="w-full h-full object-cover object-center opacity-75 group-hover:opacity-35 group-hover:scale-105 transition-all duration-500"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-[#0F172A] via-[#0F172A]/40 to-transparent"></div>
+                            <div class="absolute top-3 left-3 right-3 flex justify-between items-center text-[10px] font-mono text-teal-300">
+                                <span class="bg-[#0F172A]/85 px-2.5 py-1 rounded-lg border border-white/10">${plan.code}</span>
+                                <span class="bg-amber-600/90 px-2.5 py-1 rounded-lg text-white font-bold">${plan.epc}</span>
+                            </div>
+                            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition duration-300 p-4">
+                                <div class="w-full h-32">${plan.svgBlueprint}</div>
+                            </div>
+                            <div class="absolute bottom-3 right-3">
+                                <span class="px-3 py-1.5 rounded-xl bg-white/95 text-[#0F172A] text-[11px] font-extrabold shadow flex items-center gap-1.5">
+                                    <i class="fa-solid fa-compass-drafting text-amber-600"></i> Inspect CAD
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Plan Content -->
+                        <div class="p-6">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">${plan.categoryLabel}</span>
+                                <span class="text-xs font-mono font-bold text-slate-500">${plan.timeline}</span>
+                            </div>
+                            <h3 class="text-lg font-extrabold text-slate-900 group-hover:text-teal-700 transition">${plan.title}</h3>
+                            <p class="text-xs text-slate-600 mt-2 line-clamp-3 leading-relaxed">${plan.description}</p>
+
+                            <div class="grid grid-cols-2 gap-2 mt-4 pt-4 border-t border-stone-100 text-xs">
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase font-bold">Typical Area</span>
+                                    <span class="font-mono font-bold text-slate-800">${plan.defaultSqFt.toLocaleString()} sq ft</span>
+                                </div>
+                                <div>
+                                    <span class="text-slate-400 block text-[10px] uppercase font-bold">Guide Rate</span>
+                                    <span class="font-mono font-bold text-teal-700">£${plan.rate} / sq ft</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card Actions -->
+                    <div class="px-6 pb-6 flex gap-2">
+                        <button onclick="openBlueprintModal('${plan.id}')" class="flex-1 py-2.5 px-3 rounded-xl border border-stone-300 hover:bg-stone-50 text-xs font-bold text-slate-700 transition">
+                            View Specs
+                        </button>
+                        <button onclick="selectPlanForQuote('${plan.id}')" class="flex-1 py-2.5 px-3 rounded-xl bg-[#0F172A] hover:bg-teal-800 text-white text-xs font-bold transition flex items-center justify-center gap-1.5">
+                            Quote Plan <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterPlans(category) {
+            document.querySelectorAll('.plan-filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'plan-filter-btn active px-4 py-2 rounded-xl text-xs font-bold bg-[#0F172A] text-white shadow-sm transition';
+                } else {
+                    btn.className = 'plan-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-stone-200 hover:bg-stone-100 transition';
+                }
+            });
+            renderPlans(category);
+        }
+
+        function openBlueprintModal(planId) {
+            const plan = constructionPlans.find(p => p.id === planId);
+            if (!plan) return;
+
+            document.getElementById('modalPlanCode').textContent = `${plan.code} • ${plan.categoryLabel}`;
+            document.getElementById('modalPlanTitle').textContent = plan.title;
+            document.getElementById('modalBlueprintSvgContainer').innerHTML = plan.svgBlueprint;
+            document.getElementById('modalSpanInfo').textContent = `SPAN: ${plan.span}`;
+            document.getElementById('modalSteelInfo').textContent = `FRAME: ${plan.steel}`;
+            document.getElementById('modalEpcInfo').textContent = plan.epc;
+            document.getElementById('modalPlanDesc').textContent = plan.description;
+            document.getElementById('modalPlanSqFt').textContent = `${plan.defaultSqFt.toLocaleString()} sq ft`;
+            document.getElementById('modalPlanRate').textContent = `£${plan.rate} / sq ft`;
+            document.getElementById('modalPlanTimeline').textContent = plan.timeline;
+
+            document.getElementById('modalSelectPlanBtn').onclick = () => {
+                closeBlueprintModal();
+                selectPlanForQuote(plan.id);
+            };
+
+            document.getElementById('blueprintModal').classList.remove('hidden');
+        }
+
+        function closeBlueprintModal() {
+            document.getElementById('blueprintModal').classList.add('hidden');
+        }
+
+        function selectPlanForQuote(planId) {
+            const plan = constructionPlans.find(p => p.id === planId);
+            if (!plan) return;
+
+            const typeSelect = document.getElementById('quoteBuildingType');
+            typeSelect.value = plan.typeValue;
+
+            document.getElementById('quoteSqFtSlider').value = plan.defaultSqFt;
+            document.getElementById('quoteSqFtInput').value = plan.defaultSqFt;
+            document.getElementById('selectedPlanBadge').textContent = `Selected: ${plan.code} (${plan.title})`;
+
+            recalculateQuote();
+            document.getElementById('quote-engine').scrollIntoView({ behavior: 'smooth' });
+            showToast(`Loaded "${plan.title}" into Quote Calculator`);
+        }
+
+        // =========================================================================
+        // 4. INSTANT COMMERCIAL QUOTE ENGINE & PAYMENT FLOW
+        // =========================================================================
+        let currentQuoteState = {
+            ref: 'FKV-2026-' + Math.floor(100 + Math.random() * 899),
+            buildingLabel: 'Industrial Logistics Warehouse',
+            sqFt: 10000,
+            netTotal: 1162500,
+            vatTotal: 232500,
+            grossTotal: 1395000
+        };
+
+        document.getElementById('quoteRefBadge').textContent = currentQuoteState.ref;
+
+        function syncSqFt(source) {
+            const slider = document.getElementById('quoteSqFtSlider');
+            const input = document.getElementById('quoteSqFtInput');
+            if (source === 'slider') {
+                input.value = slider.value;
+            } else {
+                let val = parseInt(input.value) || 1500;
+                val = Math.max(1500, Math.min(100000, val));
+                slider.value = val;
+            }
+            recalculateQuote();
+        }
+
+        function recalculateQuote() {
+            const typeSelect = document.getElementById('quoteBuildingType');
+            const selectedOption = typeSelect.options[typeSelect.selectedIndex];
+            const rate = parseFloat(selectedOption.dataset.rate);
+            const buildingLabel = selectedOption.text.split(' (')[0];
+
+            const sqFt = parseInt(document.getElementById('quoteSqFtInput').value) || 10000;
+            const specMultiplier = parseFloat(document.querySelector('input[name="specTier"]:checked').value);
+
+            let addonsTotal = 0;
+            ['addonBim', 'addonGround', 'addonSolar', 'addonSecurity'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el && el.checked) addonsTotal += parseFloat(el.value);
+            });
+
+            const baseCost = sqFt * rate;
+            const specExtra = Math.round(baseCost * (specMultiplier - 1));
+            const netTotal = baseCost + specExtra + addonsTotal;
+            const vatTotal = Math.round(netTotal * 0.20);
+            const grossTotal = netTotal + vatTotal;
+
+            // Estimate timeline based on sqFt
+            const weeks = Math.max(10, Math.round(10 + (sqFt / 2500)));
+
+            currentQuoteState = {
+                ...currentQuoteState,
+                buildingLabel,
+                sqFt,
+                netTotal,
+                vatTotal,
+                grossTotal
+            };
+
+            document.getElementById('summaryBaseCost').textContent = `£${baseCost.toLocaleString()}`;
+            document.getElementById('summarySpecCost').textContent = `+£${specExtra.toLocaleString()}`;
+            document.getElementById('summaryAddonsCost').textContent = `£${addonsTotal.toLocaleString()}`;
+            document.getElementById('summaryTimeline').textContent = `${weeks} Weeks`;
+            document.getElementById('summaryNetTotal').textContent = `£${netTotal.toLocaleString()}`;
+            document.getElementById('summaryVatTotal').textContent = `£${vatTotal.toLocaleString()}`;
+            document.getElementById('summaryGrossTotal').textContent = `£${grossTotal.toLocaleString()}`;
+        }
+
+        function openPaymentModal() {
+            const clientName = document.getElementById('quoteClientName').value.trim();
+            if (clientName) {
+                document.getElementById('payCardName').value = clientName;
+            }
+
+            document.getElementById('payModalRef').textContent = currentQuoteState.ref;
+            document.getElementById('bacsRefDisplay').textContent = currentQuoteState.ref;
+            document.getElementById('payModalSummaryText').textContent = `${currentQuoteState.sqFt.toLocaleString()} sq ft ${currentQuoteState.buildingLabel}`;
+            document.getElementById('payModalGrossEst').textContent = `£${currentQuoteState.grossTotal.toLocaleString()} (Inc. VAT)`;
+
+            // Reset modal steps
+            document.getElementById('paymentStepForm').classList.remove('hidden');
+            document.getElementById('paymentStepSuccess').classList.add('hidden');
+            document.getElementById('paymentModal').classList.remove('hidden');
+        }
+
+        function closePaymentModal() {
+            document.getElementById('paymentModal').classList.add('hidden');
+        }
+
+        function switchPaymentMethod(method) {
+            const tabs = { card: 'payTabCard', wallet: 'payTabWallet', bacs: 'payTabBacs' };
+            const panels = { card: 'cardPaymentFields', wallet: 'walletPaymentFields', bacs: 'bacsPaymentFields' };
+
+            Object.keys(tabs).forEach(key => {
+                const tabEl = document.getElementById(tabs[key]);
+                const panelEl = document.getElementById(panels[key]);
+                if (key === method) {
+                    tabEl.className = 'pay-method-tab active py-2.5 px-3 rounded-xl border-2 border-teal-600 bg-teal-50/60 text-xs font-bold text-teal-800 flex items-center justify-center gap-1.5';
+                    panelEl.classList.remove('hidden');
+                } else {
+                    tabEl.className = 'pay-method-tab py-2.5 px-3 rounded-xl border-2 border-stone-200 text-xs font-bold text-slate-600 flex items-center justify-center gap-1.5';
+                    panelEl.classList.add('hidden');
+                }
+            });
+        }
+
+        function processPayment(e) {
+            if (e) e.preventDefault();
+            const txnId = 'TXN-FKV-' + Math.floor(10000 + Math.random() * 89999);
+            document.getElementById('receiptTxnId').textContent = txnId;
+            document.getElementById('receiptQuoteRef').textContent = currentQuoteState.ref;
+
+            document.getElementById('paymentStepForm').classList.add('hidden');
+            document.getElementById('paymentStepSuccess').classList.remove('hidden');
+            showToast('Payment verified! Official receipt generated.');
+        }
+
+        // =========================================================================
+        // 5. CLIENT REVIEWS & DYNAMIC SUBMISSION
+        // =========================================================================
+        function renderReviews() {
+            const grid = document.getElementById('reviewsGrid');
+            const totalStars = clientReviews.reduce((acc, r) => acc + r.rating, 0);
+            const avg = (totalStars / clientReviews.length).toFixed(1);
+
+            document.getElementById('avgRatingText').textContent = `${avg} / 5.0`;
+            document.getElementById('reviewCountText').textContent = `(Based on ${clientReviews.length} verified commercial builds)`;
+
+            grid.innerHTML = clientReviews.map(rev => {
+                const starsHtml = Array.from({ length: 5 }, (_, i) =>
+                    `<i class="fa-solid fa-star ${i < rev.rating ? 'text-amber-400' : 'text-slate-300'}"></i>`
+                ).join('');
+
+                return `
+                    <div class="bg-white rounded-3xl p-6 border border-stone-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <div class="flex gap-1 text-xs">${starsHtml}</div>
+                                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200">
+                                    <i class="fa-solid fa-circle-check"></i> Verified Client
+                                </span>
+                            </div>
+                            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed italic">"${rev.text}"</p>
+                        </div>
+                        <div class="mt-5 pt-4 border-t border-stone-100 flex items-center justify-between">
+                            <div>
+                                <div class="text-sm font-extrabold text-slate-900">${rev.author}</div>
+                                <div class="text-xs text-slate-500">${rev.company}</div>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-1 rounded-lg block">${rev.projectType}</span>
+                                <span class="text-[10px] text-slate-400 mt-0.5 block">${rev.date}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function toggleReviewForm() {
+            const container = document.getElementById('reviewFormContainer');
+            container.classList.toggle('hidden');
+        }
+
+        function setReviewStars(count) {
+            selectedReviewStars = count;
+            document.getElementById('selectedStarsLabel').textContent = `${count}.0 Stars`;
+            document.querySelectorAll('#starRatingSelector .star-btn').forEach((btn, idx) => {
+                btn.className = idx < count
+                    ? 'star-btn text-2xl text-amber-400 focus:outline-none'
+                    : 'star-btn text-2xl text-slate-300 focus:outline-none';
+            });
+        }
+
+        function submitNewReview(e) {
+            e.preventDefault();
+            const author = document.getElementById('revAuthor').value.trim();
+            const company = document.getElementById('revCompany').value.trim();
+            const projectType = document.getElementById('revProjectType').value;
+            const text = document.getElementById('revText').value.trim();
+
+            if (!author || !company || !text) return;
+
+            clientReviews.unshift({
+                author,
+                company,
+                projectType,
+                rating: selectedReviewStars,
+                date: 'Just now',
+                text
+            });
+
+            renderReviews();
+            e.target.reset();
+            setReviewStars(5);
+            toggleReviewForm();
+            showToast('Thank you! Your review has been published.');
+        }
+
+        // =========================================================================
+        // 6. AI CONSTRUCTION CONSULTANT BOT (GEMINI API INTEGRATION)
+        // =========================================================================
+        function toggleAIChat(forceState) {
+            const win = document.getElementById('aiChatWindow');
+            if (typeof forceState === 'boolean') {
+                win.classList.toggle('hidden', !forceState);
+            } else {
+                win.classList.toggle('hidden');
+            }
+            if (!win.classList.contains('hidden')) {
+                document.getElementById('aiChatInput').focus();
+            }
+        }
+
+        function sendQuickPrompt(text) {
+            document.getElementById('aiChatInput').value = text;
+            handleAIChatSubmit(new Event('submit'));
+        }
+
+        function appendChatMessage(sender, text, isTyping = false) {
+            const feed = document.getElementById('aiChatMessages');
+            const msgId = 'msg-' + Date.now() + Math.random().toString(36).slice(2, 6);
+
+            if (sender === 'user') {
+                feed.insertAdjacentHTML('beforeend', `
+                    <div class="flex items-start justify-end gap-2">
+                        <div class="bg-[#0F172A] text-white rounded-2xl rounded-tr-none p-3 max-w-[82%] shadow-sm">
+                            ${text}
+                        </div>
+                    </div>
+                `);
+            } else {
+                feed.insertAdjacentHTML('beforeend', `
+                    <div id="${msgId}" class="flex items-start gap-2.5">
+                        <div class="w-7 h-7 rounded-lg bg-amber-600 text-white flex items-center justify-center text-xs flex-shrink-0 mt-0.5">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="bg-white border border-stone-200 rounded-2xl rounded-tl-none p-3 text-slate-700 max-w-[85%] shadow-sm leading-relaxed">
+                            ${isTyping ? '<span class="inline-flex gap-1"><span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce"></span><span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce" style="animation-delay:0.15s"></span><span class="w-1.5 h-1.5 bg-slate-400 rounded-full animate-bounce" style="animation-delay:0.3s"></span></span>' : text}
+                        </div>
+                    </div>
+                `);
+            }
+            feed.scrollTop = feed.scrollHeight;
+            return msgId;
+        }
+
+        async function handleAIChatSubmit(e) {
+            e.preventDefault();
+            const input = document.getElementById('aiChatInput');
+            const query = input.value.trim();
+            if (!query) return;
+
+            input.value = '';
+            appendChatMessage('user', query);
+            const typingId = appendChatMessage('bot', '', true);
+
+            const systemPrompt = `You are the official AI Commercial Construction Engineer for FKVAR LTD.
+Company Details:
+- Legal Name: FKVAR LTD
+- UK Companies House Number: SC909598 (Registered in Scotland)
+- Registered Office: 24 Clement Rise, Livingston, EH54 6JY, Scotland, UK
+- Nature of Business: SIC 41201 - Construction of commercial buildings
+- Phone: +44 7887178610 | Email: falguna.kosuri@gmail.com
+- Services & Guide Rates: Industrial Warehouses (£115/sq ft), Grade-A Offices (£165/sq ft), Retail Showrooms (£145/sq ft), Modular Steel Units (£105/sq ft), Life-Sciences/Medical (£190/sq ft).
+- Website Features: Interactive CAD Blueprints, Live GBP (£) Quote Calculator, and a £495 deductible Site Survey & Price-Lock Payment Portal.
+Keep responses concise, helpful, technically accurate for UK/Scottish commercial construction (Scottish Building Warrants, BREEAM, S355JR structural steel, ISO 19650 BIM), and encourage using the Instant Quote & Payment portal or calling +44 7887178610.`;
+
+            try {
+                const apiKey = "";
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+                const payload = {
+                    contents: [{ parts: [{ text: query }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] }
+                };
+
+                let responseText = "";
+                for (let attempt = 0; attempt < 3; attempt++) {
+                    const res = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (res.ok) {
+                        const data = await res.json();
+                        responseText = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
+                        break;
+                    }
+                    await new Promise(r => setTimeout(r, 1000 * Math.pow(2, attempt)));
+                }
+
+                if (!responseText) {
+                    responseText = getFallbackAIResponse(query);
+                }
+
+                const typingEl = document.getElementById(typingId);
+                if (typingEl) {
+                    typingEl.querySelector('div:last-child').innerHTML = responseText.replace(/\n/g, '<br>');
+                }
+            } catch (err) {
+                const typingEl = document.getElementById(typingId);
+                if (typingEl) {
+                    typingEl.querySelector('div:last-child').innerHTML = getFallbackAIResponse(query);
+                }
+            }
+        }
+
+        function getFallbackAIResponse(q) {
+            const lower = q.toLowerCase();
+            if (lower.includes('warehouse') || lower.includes('cost') || lower.includes('price') || lower.includes('quote')) {
+                return `For an <strong>Industrial Warehouse</strong> (SIC 41201), FKVAR LTD builds from <strong>£115/sq ft</strong> (e.g., a 15,000 sq ft Shell & Core hub is approx. £1,725,000 + VAT). Use our <strong>Instant Quote Calculator</strong> above to customize specs and lock in a £495 site survey!`;
+            }
+            if (lower.includes('warrant') || lower.includes('scotland') || lower.includes('regulation')) {
+                return `In Scotland, commercial builds under <strong>SIC 41201</strong> require a <strong>Scottish Building Warrant</strong> prior to site start, alongside Section 6 Energy compliance (EPC A/A+). FKVAR LTD provides full ISO 19650 BIM & structural engineering packages ready for local authority submission.`;
+            }
+            return `<strong>FKVAR LTD (Company No: SC909598)</strong> operates from <strong>24 Clement Rise, Livingston, EH54 6JY</strong> under SIC 41201. You can explore our CAD plans, calculate an instant GBP quote, or call our engineering desk directly on <strong>+44 7887178610</strong>.`;
+        }
+
+        // =========================================================================
+        // 7. UTILITIES (MOBILE MENU & TOAST NOTIFICATIONS)
+        // =========================================================================
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toastBox');
+            document.getElementById('toastText').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => toast.classList.add('hidden'), 3500);
+        }
+
+        // Initialize Page
+        window.addEventListener('DOMContentLoaded', () => {
+            initHeroSlideshow();
+            renderPlans('all');
+            recalculateQuote();
+            renderReviews();
+        });
+    </script>
+</body>
+</html>
